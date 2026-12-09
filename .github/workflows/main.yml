@@ -19,6 +19,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Clone do repositório
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Gera a animação
       - name: Generate Cannon Blast
         uses: Man0dya/Readme-Contribution-Graph-Generator@main
         with:
@@ -28,8 +35,9 @@ jobs:
           max_targets: 100
           output_dir: .
 
+      # Salva os arquivos gerados
       - name: Commit generated animation
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update Cannon Blast animation [skip ci]"
-          file_pattern: "*-contribution-animation*.svg contribution-animation*.svg github-contribution-animation*.svg"
+          file_pattern: "*.svg"
