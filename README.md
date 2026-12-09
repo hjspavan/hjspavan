@@ -66,10 +66,19 @@ I enjoy transforming ideas into real-world solutions using **Java, Spring Boot, 
 
 <div align="center">
   
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
-  <img alt="Cannon Blast Contribution Animation" src="github-contribution-animation.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="github-contribution-animation-dark.svg"
+    />
+    <img
+      src="github-contribution-animation.svg"
+      alt="Cannon Blast Animation"
+      width="100%"
+    />
+  </picture>
+</p>
 
 ### ⭐ Thanks for visiting my profile!
 
