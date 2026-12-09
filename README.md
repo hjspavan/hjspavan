@@ -67,9 +67,8 @@ I enjoy transforming ideas into real-world solutions using **Java, Spring Boot, 
 <div align="center">
   
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hjspavan/hjspavan/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hjspavan/hjspavan/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/hjspavan/hjspavan/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
+  <img alt="Cannon Blast Contribution Animation" src="github-contribution-animation.svg" />
 </picture>
 
 ### ⭐ Thanks for visiting my profile!
