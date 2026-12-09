@@ -23,7 +23,7 @@ jobs:
       - name: Generate Pacman contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: hjspavan
           github_token: ${{ secrets.GITHUB_TOKEN }}
           games: pacman
 
