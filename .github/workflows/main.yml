@@ -1,9 +1,9 @@
 
-name: Generate Pacman Contribution Graph
+name: Generate Cannon Blast Animation
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 0 * * *"
 
   workflow_dispatch:
 
@@ -11,26 +11,27 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   generate:
-    permissions:
-      contents: write
-
     runs-on: ubuntu-latest
-    timeout-minutes: 20
 
     steps:
-      - name: Generate Pacman contribution graph
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Cannon Blast
+        uses: Man0dya/Readme-Contribution-Graph-Generator@main
         with:
           github_user_name: hjspavan
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          games: pacman
+          speed: fast
+          max_targets: 100
 
-      - name: Push generated files to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Commit generated animation
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          target_branch: pacman-output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          commit_message: "Update Cannon Blast animation [skip ci]"
+          file_pattern: "*-contribution-animation*.svg contribution-animation*.svg github-contribution-animation*.svg"
