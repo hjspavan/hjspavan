@@ -1,5 +1,5 @@
 
-name: Generate Cannon Blast Animation
+name: Generate Contribution Animation
 
 on:
   schedule:
@@ -19,9 +19,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
       - name: Generate Cannon Blast
         uses: Man0dya/Readme-Contribution-Graph-Generator@main
         with:
@@ -29,6 +26,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           speed: fast
           max_targets: 100
+          output_dir: .
 
       - name: Commit generated animation
         uses: stefanzweifel/git-auto-commit-action@v5
